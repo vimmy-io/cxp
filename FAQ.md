@@ -11,4 +11,4 @@ Although the `get_latest_deps.sh` script is not exactly cross platform, it shoul
 
 ## What's with those compiler flags?
 
-I'm not advocating the use of any of those flags, you can change them however you like. The main purpose was also to show the differences between `PUBLIC` and `PRIVATE` flags and how to seperate them nicely using `INTERFACE` libraries.
+I'm not advocating the use of any of those flags, you can change them however you like. The main purpose was also to show the differences between `PUBLIC` and `PRIVATE` flags and how to separate them nicely using `INTERFACE` libraries.

@@ -5,7 +5,7 @@ A template project for creating a cross platform C++ CMake project using _modern
 Checkout the [FAQ](/FAQ.md) if you've got questions.
 
 ## Getting Started
-- Run `get_latest_deps.sh` to pull down 3rd party dependencies from Github. Use `[-s|--ssh]` to use ssh.
+- Run `get_latest_deps.sh` to pull down 3rd party dependencies from GitHub. Use `[-s|--ssh]` to use ssh.
 - `mkdir build && cd build`
 - `cmake -G "Your Favourite Build Type" ../` Supported options are (OFF by default): `-D<OPTION>=ON`
   - PROJECT_ENABLE_BENCHMARKING - Creates sample Google Benchmark project
